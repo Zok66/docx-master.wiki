@@ -6,7 +6,7 @@
 
 ### ① 需要装 Microsoft Word 或 LibreOffice 吗？
 
-主链路**都不需要**。哪些能力依赖什么，见 [安装与版本](安装与版本#依赖)；两个可选能力（`.doc` 转换、渲染成图）需要 LibreOffice。`node scripts/doctor.js` 会探测本机实际可用情况。
+主链路**都不需要**。哪些能力依赖什么，见 [安装与版本](03-安装与版本#依赖)；两个可选能力（`.doc` 转换、渲染成图）需要 LibreOffice。`node scripts/doctor.js` 会探测本机实际可用情况。
 
 ---
 
@@ -42,7 +42,7 @@ node scripts/inspect_bookmarks.js 我的文档.docx
 
 不用重装 —— 同一个仓库两个分支，`git checkout pro` / `git checkout main` 即可。
 
-日常办公、论文、实训报告用标准版就够；要水印、形状、图表再切 `pro`。完整差异见 [安装与版本](安装与版本#两个版本怎么选)。
+日常办公、论文、实训报告用标准版就够；要水印、形状、图表再切 `pro`。完整差异见 [安装与版本](03-安装与版本#两个版本怎么选)。
 
 ---
 
@@ -72,7 +72,7 @@ node scripts/batch_fill.js 合同模板.docx 客户.csv --out-dir out/ --name "{
 
 ### ⑨ 处理涉密 / 内部文档安全吗？
 
-全程本地：不联网、不上传云转换、不执行文档里的宏和 OLE 载荷。详见 [安装与版本](安装与版本#隐私与安全) 与 [SECURITY.md](https://github.com/Zok66/docx-master/blob/main/SECURITY.md)。处理来源不明的文档时，仍建议在隔离环境跑。
+全程本地：不联网、不上传云转换、不执行文档里的宏和 OLE 载荷。详见 [安装与版本](03-安装与版本#隐私与安全) 与 [SECURITY.md](https://github.com/Zok66/docx-master/blob/main/SECURITY.md)。处理来源不明的文档时，仍建议在隔离环境跑。
 
 ---
 
